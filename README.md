@@ -7,7 +7,7 @@ A lightweight standalone Discord RCON bot for Rust servers built with C# (.NET 1
 - **Watchdog Monitor:** Sends instant Embed alerts to your Discord channel when the Rust server goes offline, crashes, or comes back online.
 - **Slash Commands:** Check server details and performance via /status and /fps (private ephemeral replies).
 - **Access Control:** Restrict commands by Discord User IDs, Role IDs, or Administrator permissions.
-- **Bilingual UI:** Supports English ("en") and Russian ("ru") in ppsettings.json.
+- **Bilingual UI:** Supports English ("en") and Russian ("ru") in appsettings.json.
 
 ### Requirements
 - Windows x64
