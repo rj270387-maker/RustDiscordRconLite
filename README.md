@@ -16,4 +16,4 @@ A lightweight standalone Discord RCON bot for Rust servers built with C# (.NET 1
 
 ### Full Pro Version
 Looking for the interactive /server control panel, /kick_player, /ban_player, /say, /restart, /cmd, admin audit logs, and a native **Linux x64** build?
-Get the Full Pro Version on [Boosty](https://boosty.to/rjohndev?utm_source=github&utm_medium=readme&utm_campaign=rust_rcon_lite).
+Get the Full Pro Version on [Boosty](https://boosty.to/rjohn_dev?utm_source=github&utm_medium=readme&utm_campaign=rust_rcon_lite).
